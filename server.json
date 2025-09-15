@@ -1,0 +1,60 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "io.github.karanb192/reddit-buddy-mcp",
+  "version": "1.0.6-test.7",
+  "description": "Reddit MCP server - browse posts, search content, analyze users.",
+  "author": {
+    "name": "Karan Bansal",
+    "email": "karanb192@gmail.com",
+    "url": "https://github.com/karanb192"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/karanb192/reddit-buddy-mcp",
+  "bugs": "https://github.com/karanb192/reddit-buddy-mcp/issues",
+  "packages": [
+    {
+      "registry_type": "npm",
+      "identifier": "@karanb192/reddit-buddy-mcp",
+      "version": "1.0.6-test.7",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "tags": [
+    "reddit",
+    "social-media",
+    "content",
+    "search",
+    "analysis"
+  ],
+  "features": [
+    "browse-subreddits",
+    "search-posts",
+    "get-comments",
+    "user-analysis",
+    "reddit-terms"
+  ],
+  "tools": [
+    {
+      "name": "browse_subreddit",
+      "description": "Browse posts from any subreddit with sorting and filtering options"
+    },
+    {
+      "name": "search_reddit",
+      "description": "Search Reddit content across all subreddits or specific ones"
+    },
+    {
+      "name": "get_post_details",
+      "description": "Get detailed information about a post including comments"
+    },
+    {
+      "name": "user_analysis",
+      "description": "Analyze a Reddit user's profile, posts, and activity"
+    },
+    {
+      "name": "reddit_explain",
+      "description": "Get explanations of Reddit terms, slang, and culture"
+    }
+  ]
+}
